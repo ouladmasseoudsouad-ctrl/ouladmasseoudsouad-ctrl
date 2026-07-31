@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Souad Oulad Masseoud 👋
 
-<!--
-**ouladmasseoudsouad-ctrl/ouladmasseoudsouad-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical Engineering Student (Embedded Systems)
 
-Here are some ideas to get you started:
+🏫 Faculty of Sciences and Techniques (FST), Morocco
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Interested in:
+- Embedded Systems
+- Internet of Things (IoT)
+- Digital Electronics
+- FPGA
+- Industrial Automation
+
+🛠 Skills:
+- C
+- Python
+- ESP32
+- Arduino
+- Logisim Evolution
+- Proteus
+- CATIA
+
+📫 Email: ouladmasseoud.souad@etu.uae.ac.ma
+
